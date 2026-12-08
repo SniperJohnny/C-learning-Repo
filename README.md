@@ -1,5 +1,7 @@
 ﻿# C++ learning
 ## [Website to learn C++ from](https://www.learncpp.com/cpp-tutorial)
+## Rules for now:
+- Take care to avoid all situations that result in undefined behavior, such as using uninitialized variables.
 ## 1.0 variables
 ### 1.1 Variable Types
 | Syntax | Description |
@@ -7,7 +9,6 @@
 | int | number (whole) (1, 2) |
 | double | numbers with decimals(19.99) |
 | char | single Character("A") |
-| string | Text("Hello World!") |
 | blool | true/false |
 
 ### 1.2 Variable initialisation
@@ -70,3 +71,27 @@ int main() {
     return 0;
 }
 ```
+
+## 3.0 Keywords and naming identifiers
+**Those are 92 words reserved for C++ own use**
+
+| Keywords| Keywords | Keywords | Keywords | Keywords|
+| ----------- | ----------- |----------- | ----------- | ----------- |
+| alignas | const| export|||
+| alignof | consteval(C++ 20+)| false|||
+| and | constexpr||||
+| and_eq | constinit(C++ 20+)||||
+| asm | const_cast||||
+| auto | continue||||
+| bitband | co_await(C++ 20+)||||
+| bitor | co_return(C++ 20+)||||
+| bool | co_yield(C++ 20+)||||
+| break | decltype||||
+| case | default||||
+| catch | delete||||
+| char8_t(C++ 20+) | do||||
+| char16_t | double||||
+| char32_t | dynamic_cast||||
+| class | else||||
+| compl | enum||||
+| concept (C++ 20+) | explicit||||
